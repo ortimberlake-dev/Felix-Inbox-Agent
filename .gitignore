@@ -1,0 +1,42 @@
+# ── Secrets & credentials — NEVER push these ──────────────────
+.env
+.streamlit/secrets.toml
+
+# ── Python cache ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Virtual environments ────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── IDE / editor ────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── Felix local archive (too large / personal data) ────────────
+Felix_Archive/
+
+# ── RAG: exclude the built FAISS index (rebuilt at startup) ────
+# The PDF must be included so Streamlit Cloud can build the index.
+rag_files/felix_faiss_index/
+
+# ── Old step files (not needed for deployment) ──────────────────
+Felix_step_1.py
+Felix_step_2.py
+Felix_step_3.py
+
+# ── Misnamed file created by a bad terminal command ─────────────
+mv _env .env
+
+# ── Claude agent session files ──────────────────────────────────
+.claude/
+
+# ── macOS metadata ──────────────────────────────────────────────
+.DS_Store
+
+# ── Windows thumbnail cache ─────────────────────────────────────
+Thumbs.db
